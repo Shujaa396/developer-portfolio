@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Syed Shujaa Hussain – Full Stack & Backend Developer. FastAPI, Node.js, Python." />
+  <title>Syed Shujaa Hussain</title>
+
+  <!-- Google Fonts (Syne + DM Mono + DM Sans kept for body/mono text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Evogria font + heading overrides -->
+  <style>
+    @font-face {
+      font-family: 'Evogria';
+      src: url('https://db.onlinewebfonts.com/t/d2a3e1b9f4c7a8e6d5f2b1c0e9a7d4f3.woff2') format('woff2'),
+           url('https://db.onlinewebfonts.com/t/d2a3e1b9f4c7a8e6d5f2b1c0e9a7d4f3.woff') format('woff');
+      font-weight: 400 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    /* Apply Evogria to every heading element */
+    h1, h2, h3, h4, h5, h6,
+    .hero-name,
+    .sec-h,
+    .proj-card h3,
+    .tl-card h3,
+    .cert-card h4 {
+      font-family: 'Evogria', 'Syne', sans-serif !important;
+      letter-spacing: 0.03em;
+    }
+  </style>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="loader-ring"></div>
+  <p class="loader-name">SSH</p>
+</div>
+
+<!-- CURSOR -->
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+
+<!-- NAVBAR -->
+<header id="header">
+  <nav class="nav-wrap">
+    <a href="#hero" class="logo">SSH<span>.</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://github.com/Shujaa396" target="_blank" class="nav-icon"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/syed-shujaa-hussain-75b7903a4" target="_blank" class="nav-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+      <button class="burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <canvas id="particles-canvas"></canvas>
+  <div class="hero-content">
+    <p class="hero-greeting">Hello, World! 👋</p>
+    <h1 class="hero-name">Syed Shujaa<br /><span class="gradient-text">Hussain</span></h1>
+    <p class="hero-subtitle">
+      I'm a <span id="typed-text" class="typed-accent"></span><span class="cursor-blink">|</span>
+    </p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+      <a href="https://drive.google.com/file/d/1yKUbA1ICJYDvlHyTWLSHtssW3jR7Xiwa/view" target="_blank" class="btn btn-outline">Download CV <i class="fa-solid fa-download"></i></a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/Shujaa396" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/syed-shujaa-hussain-75b7903a4" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:web.shujaa10@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-indicator">
+    <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+    <p>Scroll</p>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="container">
+    <div class="sec-label" data-aos="fade-right">01 — About</div>
+    <div class="about-grid">
+      <div class="about-left" data-aos="fade-right" data-aos-delay="100">
+        <h2 class="sec-h">Who I <span>Am</span></h2>
+        <p>I am a passionate full stack developer specializing in backend development and modern web technologies. I enjoy building scalable APIs, dynamic web applications, and solving complex technical problems.</p>
+        <p>From crafting clean REST APIs with FastAPI and PostgreSQL to building polished UIs — I care about every layer of the stack.</p>
+        <div class="about-chips">
+          <span>Python</span><span>FastAPI</span><span>Node.js</span>
+          <span>PostgreSQL</span><span>JavaScript</span>
+        </div>
+      </div>
+      <div class="about-right" data-aos="fade-left" data-aos-delay="150">
+        <div class="stat-box glass"><i class="fa-solid fa-folder-open"></i><strong class="count" data-n="20">0</strong><small>Projects Completed</small></div>
+        <div class="stat-box glass"><i class="fa-solid fa-microchip"></i><strong class="count" data-n="15">0</strong><small>Technologies</small></div>
+        <div class="stat-box glass"><i class="fa-solid fa-plug"></i><strong class="count" data-n="30">0</strong><small>APIs Built</small></div>
+        <div class="stat-box glass"><i class="fa-solid fa-certificate"></i><strong class="count" data-n="13">0</strong><small>Certifications</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="sec sec-dark">
+  <div class="container">
+    <div class="sec-label" data-aos="fade-right">02 — Skills</div>
+    <h2 class="sec-h" data-aos="fade-up">Tech <span>Stack</span></h2>
+    <div class="skills-grid">
+      <div class="skill-col glass" data-aos="fade-up" data-aos-delay="0">
+        <h3><i class="fa-solid fa-paintbrush"></i> Frontend</h3>
+        <div class="sbar"><div class="sbar-label"><span>HTML5</span><span>88%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="88"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>CSS3</span><span>82%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="82"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>JavaScript</span><span>75%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="75"></div></div></div>
+      </div>
+      <div class="skill-col glass" data-aos="fade-up" data-aos-delay="80">
+        <h3><i class="fa-solid fa-server"></i> Backend</h3>
+        <div class="sbar"><div class="sbar-label"><span>Python</span><span>90%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="90"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>FastAPI</span><span>87%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="87"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>Node.js</span><span>72%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="72"></div></div></div>
+      </div>
+      <div class="skill-col glass" data-aos="fade-up" data-aos-delay="160">
+        <h3><i class="fa-solid fa-database"></i> Database</h3>
+        <div class="sbar"><div class="sbar-label"><span>PostgreSQL</span><span>82%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="82"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>MongoDB</span><span>68%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="68"></div></div></div>
+      </div>
+      <div class="skill-col glass" data-aos="fade-up" data-aos-delay="240">
+        <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+        <div class="sbar"><div class="sbar-label"><span>Git / GitHub</span><span>86%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="86"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>Postman</span><span>80%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="80"></div></div></div>
+        <div class="sbar"><div class="sbar-label"><span>Swagger</span><span>78%</span></div><div class="sbar-track"><div class="sbar-fill" data-w="78"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="sec">
+  <div class="container">
+    <div class="sec-label" data-aos="fade-right">03 — Projects</div>
+    <h2 class="sec-h" data-aos="fade-up">Featured <span>Work</span></h2>
+    <div class="proj-grid">
+
+      <div class="proj-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="proj-thumb" style="--c1:#0d1f35;--c2:#0a3d62">
+          <i class="fa-solid fa-list-check"></i>
+        </div>
+        <div class="proj-body">
+          <h3>Task Manager Web App</h3>
+          <p>Full-featured task management with user authentication, CRUD operations, and a clean responsive UI — built without frontend frameworks.</p>
+          <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span></div>
+          <div class="proj-actions">
+            <a href="https://github.com/Shujaa396" target="_blank" class="plink"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="plink plink-alt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="proj-thumb" style="--c1:#0d2218;--c2:#0a4020">
+          <i class="fa-solid fa-cash-register"></i>
+        </div>
+        <div class="proj-body">
+          <h3>POS Backend API</h3>
+          <p>Production-grade point-of-sale REST API — JWT auth, inventory management, role-based access, and full OpenAPI documentation via Swagger.</p>
+          <div class="proj-tags"><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span></div>
+          <div class="proj-actions">
+            <a href="https://github.com/Shujaa396" target="_blank" class="plink"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="plink plink-alt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Docs</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="proj-thumb" style="--c1:#1a0d2e;--c2:#36106e">
+          <i class="fa-solid fa-user-astronaut"></i>
+        </div>
+        <div class="proj-body">
+          <h3>Developer Portfolio</h3>
+          <p>This portfolio — animated glassmorphism design with particle canvas, custom cursor, typing effects, and AOS scroll animations.</p>
+          <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+          <div class="proj-actions">
+            <a href="https://github.com/Shujaa396" target="_blank" class="plink"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="plink plink-alt"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="sec sec-dark">
+  <div class="container">
+    <div class="sec-label" data-aos="fade-right">04 — Experience</div>
+    <h2 class="sec-h" data-aos="fade-up">Work <span>History</span></h2>
+    <div class="timeline">
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card glass">
+          <span class="tl-date">2022 – 2024</span>
+          <h3>Freelancer <span class="tl-co">— Self-employed</span></h3>
+          <p class="tl-role">Graphics Designer &amp; Frontend Developer</p>
+          <p>Created graphic designs and responsive websites for clients across multiple industries.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card glass">
+          <span class="tl-date">2023</span>
+          <h3>Frontend Developer</h3>
+          <p>Built modern UIs using HTML, CSS, and JavaScript. Focused on clean, accessible, responsive design.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card glass">
+          <span class="tl-date">2024</span>
+          <h3>Frontend Developer</h3>
+          <p>Levelled up UI development skills and shipped multiple responsive projects with refined aesthetics.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card glass">
+          <span class="tl-date">Aug 2024 – Sep 2024</span>
+          <h3>Frontend Developer Intern <span class="tl-co">— Prodigy InfoTech</span></h3>
+          <p>Worked on web development projects, collaborated on UI components, and improved frontend skills in a team environment.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card glass">
+          <span class="tl-date">Jun 2025</span>
+          <h3>Backend Developer Intern <span class="tl-co">— Trust Nexus</span></h3>
+          <p>Built REST APIs using FastAPI and PostgreSQL — User APIs, Product APIs, Cart APIs, JWT Auth, and Swagger documentation.</p>
+          <div class="tl-tags"><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span><span>Swagger</span></div>
+        </div>
+      </div>
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot"></div>
+        <div class="tl-card glass">
+          <span class="tl-date">2025</span>
+          <h3>Frontend &amp; Backend Developer <span class="tl-co">— Tech Corp</span></h3>
+          <p>Worked across the full stack — frontend interfaces and backend APIs in a fast-paced product environment.</p>
+        </div>
+      </div>
+
+      <div class="tl-item" data-aos="fade-up">
+        <div class="tl-dot tl-dot-active"></div>
+        <div class="tl-card glass tl-card-active">
+          <span class="tl-date">2025 – Present</span>
+          <h3>Backend Developer <span class="badge-active">Current</span></h3>
+          <p>Focused on backend systems, scalable API architecture, PostgreSQL database design, and performance optimization.</p>
+          <div class="tl-tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>REST</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="sec">
+  <div class="container">
+    <div class="sec-label" data-aos="fade-right">05 — Certifications</div>
+    <h2 class="sec-h" data-aos="fade-up">Earned <span>Credentials</span></h2>
+    <div class="cert-grid">
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="0">
+        <div class="cert-icon"><i class="fa-solid fa-cloud"></i></div>
+        <div class="cert-body">
+          <h4>SAP S/4HANA: From ABAP to Cloud-Ready Applications</h4>
+          <p>Board Infinity <span>· Nov 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="60">
+        <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+        <div class="cert-body">
+          <h4>Scaling SAP ABAP with RESTful Programming (RAP)</h4>
+          <p>Board Infinity <span>· Nov 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="120">
+        <div class="cert-icon"><i class="fa-solid fa-database"></i></div>
+        <div class="cert-body">
+          <h4>Software Development on SAP HANA</h4>
+          <p>SkillUp <span>· Nov 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="0">
+        <div class="cert-icon"><i class="fa-solid fa-leaf"></i></div>
+        <div class="cert-body">
+          <h4>Introduction to MongoDB</h4>
+          <p>MongoDB <span>· Oct 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="60">
+        <div class="cert-icon"><i class="fa-brands fa-microsoft"></i></div>
+        <div class="cert-body">
+          <h4>Full Stack Integration</h4>
+          <p>Microsoft <span>· Oct 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="120">
+        <div class="cert-icon"><i class="fa-brands fa-meta"></i></div>
+        <div class="cert-body">
+          <h4>Introduction to Backend Development</h4>
+          <p>Meta <span>· Oct 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="0">
+        <div class="cert-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <div class="cert-body">
+          <h4>Learn Full Stack Web Development</h4>
+          <p>Cursa <span>· Aug 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="60">
+        <div class="cert-icon"><i class="fa-solid fa-server"></i></div>
+        <div class="cert-body">
+          <h4>Backend Development Internship</h4>
+          <p>Trust Nexus <span>· Jun 2025</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="120">
+        <div class="cert-icon"><i class="fa-solid fa-plane"></i></div>
+        <div class="cert-body">
+          <h4>Front-End Software Engineering Job Simulation</h4>
+          <p>Skyscanner <span>· Sep 2024</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="0">
+        <div class="cert-icon"><i class="fa-brands fa-js"></i></div>
+        <div class="cert-body">
+          <h4>PRDV402: Introduction to JavaScript II</h4>
+          <p>Saylor Academy <span>· Aug 2024</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="60">
+        <div class="cert-icon"><i class="fa-solid fa-terminal"></i></div>
+        <div class="cert-body">
+          <h4>CS107: C++ Programming</h4>
+          <p>Saylor Academy <span>· Aug 2024</span></p>
+        </div>
+      </div>
+
+      <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="120">
+        <div class="cert-icon"><i class="fa-solid fa-trophy"></i></div>
+        <div class="cert-body">
+          <h4>Science Exhibition – 2nd Position</h4>
+          <p>Army Public College <span>· Oct 2022</span></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec sec-dark">
+  <div class="container">
+    <div class="sec-label" data-aos="fade-right">06 — Contact</div>
+    <h2 class="sec-h" data-aos="fade-up">Let's <span>Connect</span></h2>
+    <div class="contact-grid">
+
+      <div class="contact-left" data-aos="fade-right" data-aos-delay="100">
+        <p>Open to freelance projects, internships, and full-time opportunities. Send me a message and I'll respond within 24 hours.</p>
+        <div class="cinfo-list">
+          <a href="mailto:web.shujaa10@gmail.com" class="cinfo glass"><i class="fa-solid fa-envelope"></i><span>web.shujaa10@gmail.com</span></a>
+          <a href="https://github.com/Shujaa396" target="_blank" class="cinfo glass"><i class="fa-brands fa-github"></i><span>github.com/Shujaa396</span></a>
+          <a href="https://www.linkedin.com/in/syed-shujaa-hussain-75b7903a4" target="_blank" class="cinfo glass"><i class="fa-brands fa-linkedin-in"></i><span>linkedin.com/in/syed-shujaa-hussain-75b7903a4</span></a>
+        </div>
+      </div>
+
+      <form class="contact-form glass" id="cForm" data-aos="fade-left" data-aos-delay="100" novalidate>
+        <div class="fgroup">
+          <label>Name</label>
+          <input type="text" name="name" placeholder="Your name" required />
+        </div>
+        <div class="fgroup">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="your@email.com" required />
+        </div>
+        <div class="fgroup">
+          <label>Message</label>
+          <textarea name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button type="submit" class="cta-fill" style="width:100%;justify-content:center">
+          Send Message <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <p id="fstatus"></p>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container foot-inner">
+    <p>© 2026 <strong>Syed Shujaa Hussain</strong>. Crafted with <i class="fa-solid fa-heart" style="color:#ff4f6d"></i></p>
+    <div class="foot-socials">
+      <a href="https://github.com/Shujaa396" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/syed-shujaa-hussain-75b7903a4" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:web.shujaa10@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- AOS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
